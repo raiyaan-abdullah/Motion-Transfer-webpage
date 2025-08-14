@@ -63,7 +63,7 @@
             </div>
 
             <div class="is-size-5 publication-authors">
-              <span class="author-block">Center for Research in Computer Vision, University of Central Florida<sup>1</sup>, Center for Vision Technology, SRI International <sup>2</sup></span>
+              <span class="author-block">Center for Research in Computer Vision, University of Central Florida<sup>1</sup><br/>Center for Vision Technology, SRI International <sup>2</sup></span>
             </div>
 
             <div class="column has-text-centered">
@@ -138,7 +138,130 @@
 <!-- End paper abstract -->
 
 
-
+<!-- Synthetic real vs plain bg Table -->
+<section class="hero is-small">
+  <div class="container is-max-desktop">
+    <div class="hero-body">
+      <h2 class="title is-3">Model Performance</h2>
+      <div class="content">
+        <table class="table is-bordered is-striped is-narrow is-hoverable">
+          <thead>
+            <tr>
+              <th rowspan="2">Model</th>
+              <th colspan="2">Coarse motions</th>
+              <th colspan="2">Fine motions</th>
+            </tr>
+            <tr>
+              <th>Realistic</th>
+              <th>Plain</th>
+              <th>Realistic</th>
+              <th>Plain</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th colspan="5">Unimodal Models</th>
+            </tr>
+            <tr>
+              <td>ResNet50 [resnet50]</td>
+              <td>41.30</td>
+              <td><strong>51.62</strong></td>
+              <td>-</td>
+              <td>-</td>
+            </tr>
+            <tr>
+              <td>I3D [i3d]</td>
+              <td>51.17</td>
+              <td><strong>61.18</strong></td>
+              <td>-</td>
+              <td>-</td>
+            </tr>
+            <tr>
+              <td>X3D [x3d]</td>
+              <td>71 downto | <strong>73.22</strong></td>
+              <td>-</td>
+              <td>-</td>
+            </tr>
+            <tr>
+              <td>SlowFast [slowfast]</td>
+              <td>61.45</td>
+              <td><strong>72.71</strong></td>
+              <td>-</td>
+              <td>-</td>
+            </tr>
+            <tr>
+              <td>MViTv2 [mvitv2]</td>
+              <td>51.50</td>
+              <td><strong>61.60</strong></td>
+              <td>-</td>
+              <td>-</td>
+            </tr>
+            <tr>
+              <td>Rev-MViT [rev_mvit]</td>
+              <td>47.98</td>
+              <td><strong>50.95</strong></td>
+              <td>-</td>
+              <td>-</td>
+            </tr>
+            <tr>
+              <td>AIM [aim]</td>
+              <td>82.17</td>
+              <td><strong>84.02</strong></td>
+              <td>-</td>
+              <td>-</td>
+            </tr>
+            <tr>
+              <td>UniformerV2 [uniformerv2]</td>
+              <td>67.25</td>
+              <td><strong>75.81</strong></td>
+              <td>-</td>
+              <td>-</td>
+            </tr>
+            <tr>
+              <th colspan="5">Multimodal Models</th>
+            </tr>
+            <tr>
+              <td>ActionCLIP [actionclip]</td>
+              <td>70.27</td>
+              <td><strong>78.21</strong></td>
+              <td>53.85</td>
+              <td><strong>56.48</strong></td>
+            </tr>
+            <tr>
+              <td>X-CLIP [xclip]</td>
+              <td>61.22</td>
+              <td><strong>65.43</strong></td>
+              <td>34.98</td>
+              <td><strong>36.21</strong></td>
+            </tr>
+            <tr>
+              <td>ViFi-CLIP [vificlip]</td>
+              <td>49.01</td>
+              <td><strong>51.71</strong></td>
+              <td>30.79</td>
+              <td><strong>37.49</strong></td>
+            </tr>
+            <tr>
+              <td>EZ-CLIP [ezclip]</td>
+              <td>68.38</td>
+              <td><strong>77.17</strong></td>
+              <td>38.71</td>
+              <td><strong>51.01</strong></td>
+            </tr>
+            <tr>
+              <td>FROSTER [froster]</td>
+              <td>46.91</td>
+              <td><strong>59.52</strong></td>
+              <td>33.26</td>
+              <td><strong>44.87</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- End Synthetic real vs plain bg Table -->
 
 <!--BibTex citation -->
   <section class="section" id="BibTeX">
