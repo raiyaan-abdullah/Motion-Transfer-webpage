@@ -52,54 +52,56 @@
       <div class="container is-max-desktop">
         <div class="columns is-centered">
           <div class="column has-text-centered">
-            <h1 class="title is-1 publication-title">Learning to Deny: Action Denial in Multimodal Large Language Models</h1>
+            <h1 class="title is-1 publication-title">Punching Bag vs. Punching Person: Motion Transferability in Videos</h1>
             <div class="is-size-5 publication-authors">
               <!-- Paper authors -->
               <span class="author-block"><a href="https://raiyaan.xyz/" target="_blank">Raiyaan Abdullah</a><sup>1</sup>,</span>
-              <span class="author-block">Shehreen Azad,</span>
+              <span class="author-block">Jared Claypoole<sup>2</sup>,</span>
+              <span class="author-block"><a href="https://mcogswell.io/" target="_blank">Michael Cogswell</a><sup>2</sup>,</span>
+              <span class="author-block"><a href="https://www.sri.com/people/ajay-divakaran/" target="_blank">Ajay Divakaran</a><sup>2</sup>,</span>
               <span class="author-block"><a href="https://www.crcv.ucf.edu/person/rawat/" target="_blank">Yogesh Singh Rawat</a><sup>1</sup>,</span>
             </div>
 
             <div class="is-size-5 publication-authors">
-              <span class="author-block">Center for Research in Computer Vision, University of Central Florida<sup>1</sup><br>ECCV '26</span>
+              <span class="author-block">Center for Research in Computer Vision, University of Central Florida<sup>1</sup><br/>Center for Vision Technology, SRI International <sup>2</sup><br>ICCV '25</span>
             </div>
 
             <div class="column has-text-centered">
               <div class="publication-links">
                 <!-- Arxiv PDF link -->
                 <span class="link-block">
-                  <a href="" target="_blank"
+                  <a href="https://openaccess.thecvf.com/content/ICCV2025/papers/Abdullah_Punching_Bag_vs._Punching_Person_Motion_Transferability_in_Videos_ICCV_2025_paper.pdf" target="_blank"
                     class="external-link button is-normal is-rounded is-dark">
                     <span class="icon">
                       <i class="fas fa-file-pdf"></i>
                     </span>
-                    <span>Paper (Coming Soon)</span>
+                    <span>Paper</span>
                   </a>
                 </span>
                 <span class="link-block">
-                  <a href="" target="_blank"
+                  <a href="https://iccv.thecvf.com/media/PosterPDFs/ICCV%202025/935.png?t=1757281661.8090641" target="_blank"
                     class="external-link button is-normal is-rounded is-dark">
                     <span class="icon">
                       <i class="fas fa-presentation-screen"></i>
                     </span>
-                    <span>Poster (Coming Soon)</span>
+                    <span>Poster</span>
                   </a>
                 </span>
 
                 <!-- Github link -->
                 <span class="link-block">
-                  <a href="" target="_blank"
+                  <a href="https://github.com/raiyaan-abdullah/Motion-Transfer" target="_blank"
                     class="external-link button is-normal is-rounded is-dark">
                     <span class="icon">
                       <i class="fab fa-github"></i>
                     </span>
-                    <span>Code (Coming Soon)</span>
+                    <span>Code</span>
                   </a>
                 </span>
 
                 <!-- Hugging Face link -->
                 <span class="link-block">
-                  <a href="https://huggingface.co/datasets/raiyaanabdullah/UCF101-AD" target="_blank"
+                  <a href="https://huggingface.co/datasets/raiyaanabdullah/Syn-TA" target="_blank"
                     class="external-link button is-normal is-rounded is-dark">
                     <span>🤗 Dataset</span>
                   </a>
@@ -113,20 +115,21 @@
 </section>
 
 
-<!-- Teaser video
+<!-- Teaser video-->
 <section class="hero teaser">
   <div class="container is-max-desktop">
     <div class="hero-body">
       <video poster="" id="tree" autoplay controls muted loop height="100%">
+        <!-- Your video here -->
         <source src="static/videos/punching bag teaser animation optimized.mp4"
         type="video/mp4">
       </video>
     </div>
   </div>
 </section>
-End teaser video -->
+<!-- End teaser video -->
 
-<!-- Dataset overview image
+<!-- Dataset overview image-->
 <section class="hero teaser">
   <div class="container is-max-desktop">
     <div class="hero-body" style="text-align: center;">
@@ -134,6 +137,7 @@ End teaser video -->
       <div style="text-align: center;">
         <img src="static/images/figure_all_action_v2.jpg" alt="Dataset overview" style="max-width: 100%; height: auto;" />
       </div>
+      <!-- Three-Column Image Row -->
       <div class="columns is-vcentered is-multiline">
         <div class="column is-one-third">
           <div style="text-align: center;">
@@ -154,7 +158,7 @@ End teaser video -->
     </div>
   </div>
 </section>
-End Dataset overview image -->
+<!-- End Dataset overview image -->
 
 <!-- Paper abstract -->
 <section class="section hero is-light">
@@ -164,7 +168,7 @@ End Dataset overview image -->
         <h2 class="title is-3">Abstract</h2>
         <div class="content has-text-justified">
           <p>
-            Multimodal large language models (MLLMs) have rapidly advanced video understanding, achieving strong zero-shot and few-shot recognition across standard benchmarks. Yet their ability to <b>deny</b> an action by recognizing when an activity is <b>not</b> happening despite strong contextual cues remains largely unexplored. We introduce <b>UCF101-AD</b>, a large-scale benchmark consisting of paired <i>Action-Presence</i> and <i>Action-Denial</i> clips, designed to evaluate this capacity for denial. Each negative video in UCF101-AD preserves the same contextual and motion cues (persons, objects, locations) as its positive counterpart, but the defining action itself is explicitly absent. Evaluating 20 state-of-the-art MLLMs reveals a consistent failure: models that exceed 85% accuracy on the positive action classes collapse below 50% on its action-denial counterpart, indicating a strong inclination to affirm plausible actions rather than verify that they truly occur. This exposes a critical blind spot in modern video understanding: the inability to reason causally about whether a motion actually happens. To probe this issue, we explore a causal graph formulation, <b>CausalAct</b>, which expresses scene structure through natural-language prompts linking context, interaction, and motion. Incorporating such causal cues substantially reduces false positives, demonstrating that denial is a learnable reasoning skill. UCF101-AD provides a new lens for diagnosing and improving causal reasoning in multimodal models, and will be released publicly to encourage further research on robust action understanding.
+            Action recognition models demonstrate strong generalization, but can they effectively transfer high-level motion concepts across diverse contexts, even within similar distributions? For example, can a model recognize the broad action "punching" when presented with an unseen variation such as "punching person"? To explore this, we introduce a motion transferability framework with three datasets: (1) <b>Syn-TA</b>, a synthetic dataset with 3D object motions; (2) <b>Kinetics400-TA</b>; and (3) <b>Something-Something-v2-TA</b>, both adapted from natural video datasets. We evaluate 13 state-of-the-art models on these benchmarks and observe a significant drop in performance when recognizing high-level actions in novel contexts. Our analysis reveals: 1) Multimodal models struggle more with fine-grained unknown actions than with coarse ones; 2) The bias-free <b>Syn-TA</b> proves as challenging as real-world datasets, with models showing greater performance drops in controlled settings; 3) Larger models improve transferability when spatial cues dominate but struggle with intensive temporal reasoning, while reliance on object and background cues hinders generalization. We further explore how disentangling coarse and fine motions can improve recognition in temporally challenging datasets. We believe this study establishes a crucial benchmark for assessing motion transferability in action recognition.
           </p>
         </div>
       </div>
@@ -174,7 +178,7 @@ End Dataset overview image -->
 <!-- End paper abstract -->
 
 
-<!-- Dataset Details Table
+<!-- Dataset Details Table -->
 <section class="hero is-small">
   <div class="container is-max-desktop">
     <div class="hero-body">
@@ -232,9 +236,9 @@ End Dataset overview image -->
     </div>
   </div>
 </section>
-End Dataset Details Table -->
+<!-- End Dataset Details Table -->
 
-<!-- model performance image
+<!-- model performance image-->
 <section class="hero teaser">
   <div class="container is-max-desktop">
     <h2 class="title is-3 has-text-centered">Model Performance</h2>
@@ -243,23 +247,169 @@ End Dataset Details Table -->
     </div>
   </div>
 </section>
-End model performance image -->
+<!-- End model performance image -->
+
+<!-- Synthetic real vs plain bg Table -->
+<section class="hero is-small">
+  <div class="container is-max-desktop">
+    <div class="hero-body">
+      <h2 class="title is-3 has-text-centered">Realistic vs. Plain Background Performance</h2>
+      <div class="content">
+        <div class="columns is-vcentered">
+          <!-- Left Column: Image -->
+          <div class="column is-half">
+            <div style="text-align: center;">
+              <img src="static/images/synta_v3_vs_v4.gif" alt="Model performance visualization" style="max-width: 100%; height: auto;" />
+            </div>
+          </div>
+          <!-- Right Column: Table -->
+          <div class="column is-half">
+            <table class="table is-bordered is-striped is-narrow is-hoverable">
+              <thead>
+                <tr>
+                  <th rowspan="2">Model</th>
+                  <th colspan="2">Coarse motions</th>
+                  <th colspan="2">Fine motions</th>
+                </tr>
+                <tr>
+                  <th>Realistic</th>
+                  <th>Plain</th>
+                  <th>Realistic</th>
+                  <th>Plain</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th colspan="5">Unimodal Models</th>
+                </tr>
+                <tr>
+                  <td>ResNet50 [resnet50]</td>
+                  <td>41.30</td>
+                  <td><strong>51.62</strong></td>
+                  <td>-</td>
+                  <td>-</td>
+                </tr>
+                <tr>
+                  <td>I3D</td>
+                  <td>51.17</td>
+                  <td><strong>61.18</strong></td>
+                  <td>-</td>
+                  <td>-</td>
+                </tr>
+                <tr>
+                  <td>X3D</td>
+                  <td>71.79</td>
+                  <td><strong>73.22</strong></td>
+                  <td>-</td>
+                  <td>-</td>
+                </tr>
+                <tr>
+                  <td>SlowFast</td>
+                  <td>61.45</td>
+                  <td><strong>72.71</strong></td>
+                  <td>-</td>
+                  <td>-</td>
+                </tr>
+                <tr>
+                  <td>MViTv2</td>
+                  <td>51.50</td>
+                  <td><strong>61.60</strong></td>
+                  <td>-</td>
+                  <td>-</td>
+                </tr>
+                <tr>
+                  <td>Rev-MViT</td>
+                  <td>47.98</td>
+                  <td><strong>50.95</strong></td>
+                  <td>-</td>
+                  <td>-</td>
+                </tr>
+                <tr>
+                  <td>AIM</td>
+                  <td>82.17</td>
+                  <td><strong>84.02</strong></td>
+                  <td>-</td>
+                  <td>-</td>
+                </tr>
+                <tr>
+                  <td>UniformerV2</td>
+                  <td>67.25</td>
+                  <td><strong>75.81</strong></td>
+                  <td>-</td>
+                  <td>-</td>
+                </tr>
+                <tr>
+                  <th colspan="5">Multimodal Models</th>
+                </tr>
+                <tr>
+                  <td>ActionCLIP</td>
+                  <td>70.27</td>
+                  <td><strong>78.21</strong></td>
+                  <td>53.85</td>
+                  <td><strong>56.48</strong></td>
+                </tr>
+                <tr>
+                  <td>X-CLIP</td>
+                  <td>61.22</td>
+                  <td><strong>65.43</strong></td>
+                  <td>34.98</td>
+                  <td><strong>36.21</strong></td>
+                </tr>
+                <tr>
+                  <td>ViFi-CLIP</td>
+                  <td>49.01</td>
+                  <td><strong>51.71</strong></td>
+                  <td>30.79</td>
+                  <td><strong>37.49</strong></td>
+                </tr>
+                <tr>
+                  <td>EZ-CLIP</td>
+                  <td>68.38</td>
+                  <td><strong>77.17</strong></td>
+                  <td>38.71</td>
+                  <td><strong>51.01</strong></td>
+                </tr>
+                <tr>
+                  <td>FROSTER</td>
+                  <td>46.91</td>
+                  <td><strong>59.52</strong></td>
+                  <td>33.26</td>
+                  <td><strong>44.87</strong></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- End Synthetic real vs plain bg Table -->
+
+<!-- model performance image-->
+<section class="hero teaser">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered">Proposed architecture for disentanglement</h2>
+    <div class="hero-body" style="text-align: center;">
+      <img src="static/images/improvement_architecture.jpg" alt=""/>
+    </div>
+  </div>
+</section>
+<!-- End model performance image -->
 
 <!--BibTex citation -->
   <section class="section" id="BibTeX">
     <div class="container is-max-desktop content">
       <h2 class="title">BibTeX</h2>
       <pre><code>
-        @InProceedings{Abdullah_2026_ECCV,
-          author="Abdullah, Raiyaan
-          and Azad, Shehreen
-          and Rawat, Yogesh Singh",
-          title="Learning to Deny: Action Denial in Multimodal Large Language Models",
-          booktitle="Computer Vision -- ECCV 2026",
-          publisher="Springer Nature Switzerland",
-          address="Cham",
-          pages=""
-        }    
+        @InProceedings{Abdullah_2025_ICCV,
+            author    = {Abdullah, Raiyaan and Claypoole, Jared and Cogswell, Michael and Divakaran, Ajay and Rawat, Yogesh},
+            title     = {Punching Bag vs. Punching Person: Motion Transferability in Videos},
+            booktitle = {Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV)},
+            month     = {October},
+            year      = {2025},
+            pages     = {11348-11358}
+        }       
       </code></pre>
     </div>
 </section>
